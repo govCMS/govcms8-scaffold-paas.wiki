@@ -1,0 +1,1 @@
+This document details the update process used by Lagoon when the scaffold is applied to a GovCMS8 PaaS project.
